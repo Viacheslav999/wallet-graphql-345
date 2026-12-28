@@ -9,12 +9,13 @@
   "scripts": {
     "postinstall": "prisma generate",
     "build": "nest build",
-    "format": "prettier --write \"src/**/*.ts\" prisma.config.ts",
+    "format": "prettier --write \"{src,tests}/**/*.ts\" prisma.config.ts",
     "start": "nest start",
     "start:dev": "nest start --watch --no-shell",
     "start:debug": "nest start --debug --watch",
     "start:prod": "node dist/src/main.js",
-    "lint": "eslint \"src/**/*.ts\" prisma.config.ts --fix"
+    "lint": "eslint \"{src,tests}/**/*.ts\" prisma.config.ts --fix",
+    "test": "node --test tests/*.test.ts"
   },
   "dependencies": {
     "@apollo/server": "^5.5.3",
